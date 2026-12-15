@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Hub | Modern Fashion Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            FASHION <span>HUB</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#men">Men</a></li>
+            <li><a href="#women">Women</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+       <div class="cart">
+    <a href="#cart">🛒 Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+    </nav>
+</header>
+<!-- Homepage Banner -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>WELCOME TO FASHION HUB</h1>
+
+        <p>
+            Discover the latest fashion trends.
+            Upgrade your style with our exclusive collection.
+        </p>
+
+        <a href="#shop" class="shop-btn">SHOP NOW</a>
+
+    </div>
+
+<!-- Men and Women Categories -->
+<section class="categories">
+
+    <h2>SHOP BY CATEGORY</h2>
+
+    <div class="category-container">
+
+        <!-- Men's Section -->
+        <div class="category-card men-category" id="men">
+            <h3>MEN'S FASHION</h3>
+            <p>Discover the latest styles for men.</p>
+            <a href="#men">SHOP MEN</a>
+        </div>
+
+        <!-- Women's Section -->
+        <div class="category-card women-category" id="women">
+            <h3>WOMEN'S FASHION</h3>
+            <p>Explore fashion that defines your style.</p>
+            <a href="#women">SHOP WOMEN</a>
+        </div>
+
+    </div>
+
+</section><!-- Featured Products Section -->
+<section class="products" id="shop">
+
+    <h2>FEATURED PRODUCTS</h2>
+
+    <p class="products-description">
+        Explore our latest fashion collection.
+    </p>
+
+<!-- Product Search -->
+<div class="product-search">
+
+    <input
+        type="text"
+        id="search-input"
+        placeholder="Search for products..."
+    >
+
+</div>
+
+<!-- Product Category Filters -->
+<div class="filter-buttons">
+
+    <button class="filter-btn active" data-filter="all">
+        ALL
+    </button>
+
+    <button class="filter-btn" data-filter="hoodies">
+        HOODIES
+    </button>
+
+    <button class="filter-btn" data-filter="tshirts">
+        T-SHIRTS
+    </button>
+
+    <button class="filter-btn" data-filter="jeans">
+        JEANS
+    </button>
+
+    <button class="filter-btn" data-filter="sneakers">
+        SNEAKERS
+    </button>
+
+    <button class="filter-btn" data-filter="shoes">
+        SHOES
+    </button>
+
+</div>
+
+    
+        <div class="product-container">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="hoodies">
+            <img src="images/hoddies.jpg" alt="Hoodies">
+            <h3>Hoodies</h3>
+            <p class="price">KSh 2,500</p>
+            <button class="add-cart" data-name="Hoodies" data-price="2500">
+    ADD TO CART
+</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="tshirts">
+            <img src="images/tshirts.jpg" alt="T-Shirts">
+            <h3>T-Shirts</h3>
+            <p class="price">KSh 1,200</p>
+            <button class="add-cart" data-name="T-Shirts" data-price="1200">
+    ADD TO CART
+</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="jeans">
+            <img src="images/jeans.jpg" alt="Jeans">
+            <h3>Jeans</h3>
+            <p class="price">KSh 2,000</p>
+            <button class="add-cart" data-name="Jeans" data-price="2000">
+    ADD TO CART
+</button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="sneakers">
+            <img src="images/sneakers.jpg" alt="Sneakers">
+            <h3>Sneakers</h3>
+            <p class="price">KSh 3,500</p>
+            <button class="add-cart" data-name="Sneakers" data-price="3500">
+    ADD TO CART
+</button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="shoes">
+            <img src="images/shoes.jpg" alt="Shoes">
+            <h3>Shoes</h3>
+            <p class="price">KSh 4,000</p>
+            <button class="add-cart" data-name="Shoes" data-price="4000">
+    ADD TO CART
+</button>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Java<!-- Shopping Cart Section -->
+<section class="shopping-cart" id="cart">
+
+    <h2>YOUR SHOPPING CART</h2>
+
+    <div id="cart-items">
+
+        <!-- Cart products will appear here -->
+
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: KSh <span id="cart-total">0</span></h3>
+    </div>
+
+    <button id="checkout-btn">PROCEED TO CHECKOUT</button>
+</section>
+     <!-- CHECKOUT SECTION -->
+<section class="checkout" id="checkout">
+
+    <h2>CHECKOUT</h2>
+    <p class="checkout-description">Complete your order below.</p>
+
+    <div class="checkout-container">
+
+        <div class="checkout-form">
+            <h3>Customer Details</h3>
+
+            <form id="checkout-form">
+
+                <input type="text" id="customer-name"
+                    placeholder="Full Name" required>
+
+                <input type="tel" id="customer-phone"
+                    placeholder="Phone Number" required>
+
+                <input type="email" id="customer-email"
+                    placeholder="Email Address" required>
+
+                <textarea id="customer-address"
+                    placeholder="Delivery Address" required></textarea>
+
+                <label for="payment-method">Payment Method</label>
+
+                <select id="payment-method" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                    <option value="M-Pesa">M-Pesa</option>
+                </select>
+
+                <button type="submit">PLACE ORDER</button>
+
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h3>Your Order Summary</h3>
+
+            <div id="checkout-items"></div>
+
+            <h3 class="checkout-total">
+                Total: KSh <span id="checkout-total">0</span>
+            </h3>
+        </div>
+
+    </div>
+
+    <p id="checkout-status"></p>
+
+</section>
+<!-- About Us Section -->
+<section class="about" id="about">
+
+    <h2>ABOUT FASHION HUB</h2>
+
+    <div class="about-content">
+
+        <h3>Welcome to Fashion Hub</h3>
+
+        <p>
+            Fashion Hub is your destination for modern and stylish fashion.
+            We offer a collection of quality clothing, sneakers and shoes
+            designed to help you express your personal style.
+        </p>
+
+        <p>
+            Our goal is to make fashion accessible, affordable and enjoyable
+            for everyone. Discover your style with Fashion Hub.
+        </p>
+
+        <h3>Our Mission</h3>
+
+        <p>
+            To provide fashionable, quality and affordable clothing
+            while delivering a great shopping experience to our customers.
+        </p>
+
+    </div>
+
+</section>
+<!-- Contact Us Section -->
+<section class="contact" id="contact">
+
+    <h2>CONTACT US</h2>
+
+    <p class="contact-description">
+        Have a question? We'd love to hear from you.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Get In Touch</h3>
+
+            <p><strong>Store:</strong> Fashion Hub</p>
+
+            <p><strong>Email:</strong> info@fashionhub.com</p>
+
+            <p><strong>Phone:</strong> +254 700 000 000</p>
+
+            <p><strong>Location:</strong> Kenya</p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <form id="contact-form">
+
+                <input type="text" id="contact-name"
+                    placeholder="Your Name" required>
+
+                <input type="email" id="contact-email"
+                    placeholder="Your Email" required>
+
+                <input type="text" id="contact-subject"
+                    placeholder="Subject" required>
+
+                <textarea id="contact-message"
+                    placeholder="Your Message" required></textarea>
+
+                <button type="submit">SEND MESSAGE</button>
+
+            </form>
+
+            <p id="contact-status"></p>
+
+        </div>
+
+    </div>
+
+</section><!-- FOOTER SECTION -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>FASHION <span>HUB</span></h2>
+            <p>Your destination for modern, stylish and affordable fashion.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>QUICK LINKS</h3>
+            <a href="index.html">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#men">Men</a>
+            <a href="#women">Women</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>CONTACT US</h3>
+            <p>Email: info@fashionhub.com</p>
+            <p>Phone: +254 700 000 000</p>
+            <p>Location: Kenya</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Fashion Hub. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="back-to-top" title="Back to Top">↑</button>
+Script -->    
+<script src="script.js"></script>
+
+</body>
+</html>
